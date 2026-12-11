@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>KORA HOME — Mebel Katalogi va Buyurtma</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <div class="container nav">
+      <a href="#" class="logo">KORA HOME</a>
+      <ul class="nav-links">
+        <li><a href="#katalog">Katalog</a></li>
+        <li><a href="#buyurtma">Buyurtma</a></li>
+        <li><a href="#aloqa">Aloqa</a></li>
+      </ul>
+      <a href="#buyurtma" class="btn btn-primary">Buyurtma berish</a>
+    </div>
+  </header>
+
+  <main>
+    <div class="container hero">
+      <div>
+        <h1>Uyingiz uchun tabiiy va qulay mebellar</h1>
+        <p>Tayyor kolleksiya yoki sizning o‘lchamingizga mos individual buyurtma asosida mebel ishlab chiqarish. Sifatli mato va mustahkam karkas.</p>
+        <div class="hero-actions">
+          <a href="#katalog" class="btn btn-primary">Katalogga o‘tish</a>
+          <a href="#buyurtma" class="btn btn-outline">O‘lcham bo‘yicha buyurtma</a>
+        </div>
+      </div>
+      <div class="hero-card">
+        <img src="https://cdn.dafna.uz/blog/90181751620532.png" alt="Zamonaviy yumshoq divan" />
+        <div class="hero-meta">
+          <strong>“Nord” yumshoq divani</strong>
+          <span class="price">6 400 000 so‘m</span>
+        </div>
+      </div>
+    </div>
+
+    <section id="katalog">
+      <div class="container">
+        <div class="section-head">
+          <h2>Mebel katalogi</h2>
+          <div class="filters">
+            <button class="filter-btn active" data-cat="all">Barchasi</button>
+            <button class="filter-btn" data-cat="divan">Divanlar</button>
+            <button class="filter-btn" data-cat="stol">Stol-stullar</button>
+            <button class="filter-btn" data-cat="yotoq">Yotoqxona</button>
+          </div>
+        </div>
+
+        <div class="grid" id="catalogGrid">
+          <article class="card" data-cat="divan">
+            <img src="https://cdn.dafna.uz/blog/90181751620532.png" alt="Nord divani" />
+            <div class="card-body">
+              <span class="tag">Divanlar</span>
+              <h3>Nord 3-o‘rinli divan</h3>
+              <p class="spec">220 × 95 sm • Velyur mato • Yog‘och oyoq</p>
+              <div class="card-footer">
+                <span class="price">6 400 000 so‘m</span>
+                <button class="btn btn-primary select-model" data-model="Nord 3-o‘rinli divan">Tanlash</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="card" data-cat="stol">
+            <img src="https://rhkrlimujtjlejqhwwuc.supabase.co/storage/v1/object/public/product-images/uploads/321a862e-b187-4f18-b8ef-daa338462b4b.jpg" alt="Ovqatlanish stoli va stullar" />
+            <div class="card-body">
+              <span class="tag">Stol-stullar</span>
+              <h3>Linen ovqatlanish to‘plami</h3>
+              <p class="spec">160 × 90 sm • Tabiiy yog‘och • 4 ta stul</p>
+              <div class="card-footer">
+                <span class="price">4 850 000 so‘m</span>
+                <button class="btn btn-primary select-model" data-model="Linen ovqatlanish to‘plami">Tanlash</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="card" data-cat="yotoq">
+            <img src="https://cdn.dafna.uz/blog/90181751620532.png" alt="Aura yumshoq krovat" />
+            <div class="card-body">
+              <span class="tag">Yotoqxona</span>
+              <h3>Aura yumshoq krovat</h3>
+              <p class="spec">180 × 200 sm • Ko‘tarish mexanizmi • Mato</p>
+              <div class="card-footer">
+                <span class="price">7 200 000 so‘m</span>
+                <button class="btn btn-primary select-model" data-model="Aura yumshoq krovat">Tanlash</button>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="buyurtma">
+      <div class="container">
+        <div class="order-box">
+          <h2>Buyurtma qoldirish</h2>
+          <p>Modelni tanlang yoki o‘zingizga kerakli o‘lcham va rangni yozing — menejerimiz bog‘lanadi.</p>
+          <form id="orderForm">
+            <div class="form-grid">
+              <div class="field">
+                <label for="name">Ismingiz</label>
+                <input id="name" type="text" placeholder="Masalan: Jasurbek" required />
+              </div>
+              <div class="field">
+                <label for="phone">Telefon raqam</label>
+                <input id="phone" type="tel" placeholder="+998 90 123 45 67" required />
+              </div>
+              <div class="field full">
+                <label for="model">Mebel modeli</label>
+                <select id="model">
+                  <option value="Nord 3-o‘rinli divan">Nord 3-o‘rinli divan (6 400 000 so‘m)</option>
+                  <option value="Linen ovqatlanish to‘plami">Linen ovqatlanish to‘plami (4 850 000 so‘m)</option>
+                  <option value="Aura yumshoq krovat">Aura yumshoq krovat (7 200 000 so‘m)</option>
+                  <option value="Individual buyurtma">Individual buyurtma (o‘lcham bo‘yicha)</option>
+                </select>
+              </div>
+              <div class="field full">
+                <label for="note">Rang, o‘lcham yoki qo‘shimcha izoh</label>
+                <textarea id="note" rows="3" placeholder="Masalan: 240 sm uzunlikda, och kulrang matoda..."></textarea>
+              </div>
+            </div>
+            <button type="submit" class="btn btn-primary">Buyurtmani yuborish</button>
+            <div class="status-msg" id="statusMsg"></div>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer id="aloqa">
+    <div class="container">
+      <p>KORA HOME • Dushanba–Shanba: 09:00–20:00 • Yetkazib berish va o‘rnatish xizmati mavjud</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
